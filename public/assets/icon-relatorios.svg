@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="SVG">
+<path id="Vector" d="M14.9999 2.0002H5.99991C5.46948 2.0002 4.96077 2.21091 4.5857 2.58598C4.21063 2.96105 3.99991 3.46976 3.99991 4.0002V20.0002C3.99991 20.5306 4.21063 21.0393 4.5857 21.4144C4.96077 21.7895 5.46948 22.0002 5.99991 22.0002H17.9999C18.5303 22.0002 19.0391 21.7895 19.4141 21.4144C19.7892 21.0393 19.9999 20.5306 19.9999 20.0002V7.0002L14.9999 2.0002Z" stroke="var(--stroke-0, #FC70ED)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_2" d="M14.0001 2.0002V6.0002C14.0001 6.53063 14.2108 7.03934 14.5859 7.41441C14.961 7.78948 15.4697 8.0002 16.0001 8.0002H20.0001" stroke="var(--stroke-0, #FC70ED)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_3" d="M7.99995 18V16" stroke="var(--stroke-0, #FC70ED)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_4" d="M12 18.0002V14.0002" stroke="var(--stroke-0, #FC70ED)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_5" d="M16 18.0001V12.0001" stroke="var(--stroke-0, #FC70ED)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
